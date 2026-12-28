@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Meerkats</title>
+    <meta name="robots" content="noindex" />
+    <script>
+      // The preview: tools finish reading in 8 seconds, and /?new starts over.
+      window.__syncMs = 8000
+      if (/[?&]new\b/.test(location.search)) {
+        localStorage.clear()
+        sessionStorage.clear()
+        history.replaceState(null, '', '/mkats-onboarding-site/')
+      }
+    </script>
+    <link rel="icon" href="/mkats-onboarding-site/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/mkats-onboarding-site/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/mkats-onboarding-site/favicon/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/mkats-onboarding-site/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/mkats-onboarding-site/favicon/site.webmanifest" />
+    <script>
+      // Apply the saved Light/Dark/System theme before first paint (mirrors src/lib/theme.ts).
+      (function () {
+        try {
+          var p = localStorage.getItem('mk_theme') || 'light'
+          var t = p === 'dark' || (p === 'system' && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light'
+          document.documentElement.dataset.theme = t
+          document.documentElement.style.colorScheme = t
+        } catch (e) {}
+      })()
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/mkats-onboarding-site/assets/index-DY93dyLO.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

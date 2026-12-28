@@ -1,0 +1,1 @@
+import{j as s,P as t,b as a}from"./main-h9bqcDlu.js";import{O as e}from"./DataSourcesOAuthApps-BuA54ENL.js";import"./index-DY93dyLO.js";import"./dataSources-0mujzpHN.js";import"./connectorLogos-Dg4BgFLm.js";function m(){return s.jsx(t,{children:s.jsxs("div",{className:"flex flex-col gap-5",children:[s.jsx(a,{title:"OAuth apps"}),s.jsx(e,{global:!0})]})})}export{m as default};

@@ -1,0 +1,1 @@
+import{u as i,j as s,T as a}from"./main-h9bqcDlu.js";import{L as n}from"./LakeStatusBanner-Cww2aZci.js";const o=[{id:"metrics",label:"Metrics"},{id:"metric-review",label:"Review"}];function p({value:e}){const{go:r}=i();return s.jsxs(s.Fragment,{children:[s.jsx(a,{items:o,value:e,onChange:t=>{t!==e&&r(t)}}),s.jsx(n,{})]})}export{p as M};

@@ -1,0 +1,1 @@
+import{j as e,P as t,b as a}from"./main-h9bqcDlu.js";import"./index-DY93dyLO.js";function x(){return e.jsxs(t,{children:[e.jsx(a,{title:"Ad data reset"}),e.jsx("p",{className:"py-8 text-center text-base text-muted",children:"Not available yet."})]})}export{x as default};

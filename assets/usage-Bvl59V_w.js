@@ -1,0 +1,1 @@
+import{a7 as e}from"./main-h9bqcDlu.js";const g={async me(a,t){const{data:r}=await e.get("/usage/me",{params:{range:a,group_by:t}});return r},async org(a,t,r){const{data:s}=await e.get(`/usage/org/${a}`,{params:{range:t,group_by:r}});return s},async admin(a,t,r={}){const{data:s}=await e.get("/usage/admin",{params:{range:a,group_by:t,...r}});return s}};export{g as u};
